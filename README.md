@@ -1,7 +1,8 @@
 # MOP 3231 Machine Learning (Python) — Final exam, 14 December 2026
 
 Narxoz University, School of Digital Technologies, fall semester 2026-2027.
-120 minutes, 100 points: practical part (Tasks 1–3, 60 points) and theoretical part (Tasks 4–7, 40 points).
+120 minutes, 100 points: practical part (Tasks 1–3, 60 points) and theoretical part (Tasks 4–7, 40 points: 20 multiple-choice
+questions; type the letters into the `answers` cell of the notebook).
 
 ## Start (first 5 minutes)
 
